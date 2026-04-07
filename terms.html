@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conditions d'utilisation de Vibora - Application de padel">
+  <title>Conditions d'utilisation - Vibora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #10B981;
+      --primary-dark: #059669;
+      --text-primary: #1E293B;
+      --text-secondary: #64748B;
+      --text-muted: #94A3B8;
+      --background: #FFFFFF;
+      --surface: #F8FAFC;
+      --border: #E2E8F0;
+      --warning: #F59E0B;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-primary);
+      background-color: var(--background);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .header .subtitle {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      display: inline-block;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .update-date {
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .intro {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 32px;
+      border-left: 4px solid var(--primary);
+    }
+
+    .intro p {
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 40px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    li::marker {
+      color: var(--primary);
+    }
+
+    .warning-box {
+      background: rgba(245, 158, 11, 0.1);
+      border-left: 4px solid var(--warning);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+
+    .warning-box p {
+      margin: 0;
+      color: #92400E;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .contact-box h3 {
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+    }
+
+    .contact-box a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      background: var(--surface);
+      padding: 32px 24px;
+      text-align: center;
+      margin-top: 48px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-links {
+      margin-bottom: 16px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      margin: 0 16px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--primary);
+    }
+
+    .footer p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        padding: 40px 20px;
+      }
+
+      .header h1 {
+        font-size: 1.75rem;
+      }
+
+      .container {
+        padding: 32px 16px;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Vibora</div>
+    <h1>Conditions d'utilisation</h1>
+    <p class="subtitle">Règles d'utilisation de l'application</p>
+  </header>
+
+  <main class="container">
+    <p class="update-date">Dernière mise à jour : Avril 2025</p>
+
+    <div class="intro">
+      <p>Bienvenue sur Vibora ! En utilisant notre application, vous acceptez les présentes conditions d'utilisation. Veuillez les lire attentivement.</p>
+    </div>
+
+    <h2>1. Acceptation des conditions</h2>
+    <p>En créant un compte ou en utilisant l'application Vibora, vous reconnaissez avoir lu, compris et accepté d'être lié par les présentes conditions d'utilisation ainsi que par notre <a href="/privacy">Politique de confidentialité</a>.</p>
+    <p>Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser l'application.</p>
+
+    <h2>2. Description du service</h2>
+    <p>Vibora est une application mobile gratuite permettant aux joueurs de padel de :</p>
+    <ul>
+      <li>Créer un profil et se connecter avec d'autres joueurs</li>
+      <li>Organiser et rejoindre des matchs, entraînements et tournois</li>
+      <li>Communiquer via la messagerie instantanée</li>
+      <li>Suivre leurs statistiques et progression</li>
+      <li>Découvrir des clubs et événements près de chez eux</li>
+    </ul>
+
+    <h2>3. Inscription et compte</h2>
+    <p>Pour utiliser Vibora, vous devez :</p>
+    <ul>
+      <li>Avoir au moins 16 ans</li>
+      <li>Créer un compte en fournissant des informations exactes et à jour</li>
+      <li>Utiliser une adresse email valide vous appartenant</li>
+      <li>Maintenir la confidentialité de vos identifiants de connexion</li>
+    </ul>
+    <p>Vous êtes responsable de toutes les activités effectuées sous votre compte.</p>
+
+    <h2>4. Règles de conduite</h2>
+    <p>En utilisant Vibora, vous vous engagez à :</p>
+    <ul>
+      <li>Respecter les autres utilisateurs</li>
+      <li>Ne pas publier de contenu offensant, discriminatoire ou illégal</li>
+      <li>Ne pas harceler, menacer ou intimider d'autres utilisateurs</li>
+      <li>Utiliser l'application uniquement à des fins légitimes liées au padel</li>
+      <li>Ne pas usurper l'identité d'une autre personne</li>
+      <li>Ne pas utiliser de bots ou de moyens automatisés</li>
+    </ul>
+
+    <div class="warning-box">
+      <p><strong>Attention :</strong> Tout comportement inapproprié peut entraîner la suspension ou la suppression définitive de votre compte sans préavis.</p>
+    </div>
+
+    <h2>5. Contenu utilisateur</h2>
+    <p>Vous conservez tous les droits sur le contenu que vous publiez (photos, textes, commentaires).</p>
+    <p>En publiant du contenu sur Vibora, vous accordez à Vibora une licence mondiale, non exclusive, gratuite et transférable pour utiliser, reproduire, modifier et afficher ce contenu dans le cadre du fonctionnement de l'application.</p>
+    <p>Vous garantissez que :</p>
+    <ul>
+      <li>Vous êtes propriétaire du contenu ou avez les droits nécessaires</li>
+      <li>Le contenu ne viole pas les droits de tiers</li>
+      <li>Le contenu est conforme à nos règles de conduite</li>
+    </ul>
+
+    <h2>6. Interactions entre utilisateurs</h2>
+    <p>Vibora facilite la mise en relation entre joueurs de padel. Cependant :</p>
+    <ul>
+      <li>Nous ne vérifions pas l'identité des utilisateurs</li>
+      <li>Nous ne garantissons pas la fiabilité des informations de profil</li>
+      <li>Vous êtes responsable de vos interactions avec les autres utilisateurs</li>
+      <li>Nous vous encourageons à faire preuve de prudence lors de rencontres en personne</li>
+    </ul>
+
+    <h2>7. Propriété intellectuelle</h2>
+    <p>Vibora et tout son contenu (logo, design, code, textes) sont la propriété exclusive de Vibora ou de ses partenaires.</p>
+    <p>Vous ne pouvez pas :</p>
+    <ul>
+      <li>Copier, modifier ou distribuer le contenu de l'application</li>
+      <li>Utiliser nos marques sans autorisation écrite</li>
+      <li>Tenter de décompiler ou désassembler l'application</li>
+    </ul>
+
+    <h2>8. Limitation de responsabilité</h2>
+    <p>Vibora est fournie "en l'état" sans garantie d'aucune sorte.</p>
+    <p>Nous ne pouvons être tenus responsables :</p>
+    <ul>
+      <li>Des interactions entre utilisateurs en dehors de l'application</li>
+      <li>Des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser le service</li>
+      <li>Des pertes de données</li>
+      <li>Des interruptions de service</li>
+    </ul>
+    <p>Dans la mesure permise par la loi, notre responsabilité totale est limitée au montant que vous avez payé pour utiliser nos services (le cas échéant).</p>
+
+    <h2>9. Modifications du service</h2>
+    <p>Nous nous réservons le droit de :</p>
+    <ul>
+      <li>Modifier, suspendre ou interrompre tout ou partie du service</li>
+      <li>Ajouter ou supprimer des fonctionnalités</li>
+      <li>Mettre à jour ces conditions d'utilisation</li>
+    </ul>
+    <p>Les modifications importantes vous seront notifiées via l'application ou par email.</p>
+
+    <h2>10. Résiliation</h2>
+    <p>Vous pouvez supprimer votre compte à tout moment depuis les paramètres de l'application.</p>
+    <p>Nous pouvons suspendre ou supprimer votre compte si :</p>
+    <ul>
+      <li>Vous violez ces conditions d'utilisation</li>
+      <li>Votre comportement nuit à d'autres utilisateurs ou au service</li>
+      <li>Nous soupçonnons une activité frauduleuse</li>
+    </ul>
+
+    <h2>11. Droit applicable</h2>
+    <p>Les présentes conditions sont régies par le droit français. Tout litige sera soumis à la compétence exclusive des tribunaux français.</p>
+
+    <h2>12. Contact</h2>
+    <p>Pour toute question concernant ces conditions d'utilisation :</p>
+
+    <div class="contact-box">
+      <h3>Nous contacter</h3>
+      <p>Email : <a href="mailto:support@viboraapp.com">support@viboraapp.com</a></p>
+      <p style="margin-top: 12px;">Consultez également notre <a href="/support">page de support</a> pour la FAQ.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/privacy">Confidentialité</a>
+      <a href="/terms">Conditions</a>
+      <a href="/support">Support</a>
+    </div>
+    <p>&copy; 2025 Vibora. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>

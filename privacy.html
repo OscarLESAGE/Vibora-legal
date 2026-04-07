@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Politique de confidentialité de Vibora - Application de padel">
+  <title>Politique de confidentialité - Vibora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #10B981;
+      --primary-dark: #059669;
+      --text-primary: #1E293B;
+      --text-secondary: #64748B;
+      --text-muted: #94A3B8;
+      --background: #FFFFFF;
+      --surface: #F8FAFC;
+      --border: #E2E8F0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-primary);
+      background-color: var(--background);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .header .subtitle {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      display: inline-block;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .update-date {
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .intro {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 32px;
+      border-left: 4px solid var(--primary);
+    }
+
+    .intro p {
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 40px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+    }
+
+    h2::before {
+      content: '';
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      position: relative;
+    }
+
+    li::marker {
+      color: var(--primary);
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .contact-box h3 {
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+    }
+
+    .contact-box a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      background: var(--surface);
+      padding: 32px 24px;
+      text-align: center;
+      margin-top: 48px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-links {
+      margin-bottom: 16px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      margin: 0 16px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--primary);
+    }
+
+    .footer p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        padding: 40px 20px;
+      }
+
+      .header h1 {
+        font-size: 1.75rem;
+      }
+
+      .container {
+        padding: 32px 16px;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Vibora</div>
+    <h1>Politique de confidentialité</h1>
+    <p class="subtitle">Protection de vos données personnelles</p>
+  </header>
+
+  <main class="container">
+    <p class="update-date">Dernière mise à jour : Avril 2025</p>
+
+    <div class="intro">
+      <p>Chez Vibora, nous accordons une importance primordiale à la protection de vos données personnelles. Cette politique explique quelles données nous collectons, comment nous les utilisons et quels sont vos droits.</p>
+    </div>
+
+    <h2>1. Données collectées</h2>
+    <p>Lors de votre utilisation de Vibora, nous collectons les données suivantes :</p>
+
+    <p><strong>Données de profil :</strong></p>
+    <ul>
+      <li>Adresse email</li>
+      <li>Nom et prénom</li>
+      <li>Photo de profil (optionnel)</li>
+      <li>Niveau de jeu et position de jeu</li>
+      <li>Main dominante</li>
+      <li>Biographie (optionnel)</li>
+    </ul>
+
+    <p><strong>Données de localisation :</strong></p>
+    <ul>
+      <li>Ville</li>
+      <li>Coordonnées géographiques (pour trouver des joueurs à proximité)</li>
+    </ul>
+
+    <p><strong>Données d'utilisation :</strong></p>
+    <ul>
+      <li>Activités créées et participations</li>
+      <li>Interactions sociales (abonnements, likes, commentaires)</li>
+      <li>Messages échangés avec d'autres utilisateurs</li>
+      <li>Statistiques de jeu et progression</li>
+    </ul>
+
+    <h2>2. Utilisation des données</h2>
+    <p>Vos données sont utilisées pour :</p>
+    <ul>
+      <li>Permettre le fonctionnement de l'application</li>
+      <li>Vous mettre en relation avec d'autres joueurs de padel</li>
+      <li>Personnaliser votre expérience utilisateur</li>
+      <li>Vous envoyer des notifications pertinentes (rappels de matchs, messages)</li>
+      <li>Améliorer nos services et développer de nouvelles fonctionnalités</li>
+      <li>Assurer la sécurité de la plateforme</li>
+    </ul>
+
+    <h2>3. Partage des données</h2>
+    <p>Vos informations de profil sont visibles par les autres utilisateurs selon vos paramètres de confidentialité :</p>
+    <ul>
+      <li><strong>Compte public :</strong> tous les utilisateurs peuvent voir votre profil et vos activités</li>
+      <li><strong>Compte privé :</strong> seuls vos abonnés approuvés peuvent voir vos activités</li>
+    </ul>
+    <p><strong>Nous ne vendons jamais vos données à des tiers.</strong></p>
+    <p>Nous pouvons partager des données anonymisées avec nos partenaires techniques pour améliorer le service.</p>
+
+    <h2>4. Stockage et sécurité</h2>
+    <p>Vos données sont stockées de manière sécurisée sur des serveurs hébergés par Supabase (infrastructure cloud conforme aux standards de sécurité). Nous mettons en œuvre des mesures techniques et organisationnelles appropriées :</p>
+    <ul>
+      <li>Chiffrement des données en transit (HTTPS/TLS)</li>
+      <li>Authentification sécurisée par code OTP</li>
+      <li>Accès restreint aux données personnelles</li>
+      <li>Sauvegardes régulières</li>
+    </ul>
+
+    <h2>5. Vos droits (RGPD)</h2>
+    <p>Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants :</p>
+    <ul>
+      <li><strong>Droit d'accès :</strong> obtenir une copie de vos données personnelles</li>
+      <li><strong>Droit de rectification :</strong> corriger vos données inexactes</li>
+      <li><strong>Droit à l'effacement :</strong> demander la suppression de vos données</li>
+      <li><strong>Droit à la portabilité :</strong> récupérer vos données dans un format structuré</li>
+      <li><strong>Droit d'opposition :</strong> vous opposer à certains traitements</li>
+      <li><strong>Droit à la limitation :</strong> limiter le traitement de vos données</li>
+    </ul>
+    <p>Pour exercer ces droits, contactez-nous à <a href="mailto:privacy@viboraapp.com">privacy@viboraapp.com</a>.</p>
+
+    <h2>6. Cookies et traceurs</h2>
+    <p>L'application mobile Vibora n'utilise pas de cookies. Nous utilisons des identifiants techniques pour :</p>
+    <ul>
+      <li>Maintenir votre session de connexion</li>
+      <li>Envoyer des notifications push</li>
+      <li>Analyser l'utilisation de manière anonyme pour améliorer le service</li>
+    </ul>
+
+    <h2>7. Durée de conservation</h2>
+    <p>Vos données sont conservées tant que votre compte est actif. Après suppression de votre compte :</p>
+    <ul>
+      <li>Vos données personnelles sont effacées dans un délai de 30 jours</li>
+      <li>Certaines données peuvent être conservées de manière anonymisée à des fins statistiques</li>
+      <li>Les messages envoyés à d'autres utilisateurs peuvent rester visibles pour eux</li>
+    </ul>
+
+    <h2>8. Mineurs</h2>
+    <p>Vibora est destiné aux personnes de 16 ans et plus. Nous ne collectons pas sciemment de données concernant des enfants de moins de 16 ans.</p>
+
+    <h2>9. Modifications</h2>
+    <p>Nous pouvons mettre à jour cette politique de confidentialité. Les modifications importantes vous seront notifiées via l'application. Nous vous encourageons à consulter régulièrement cette page.</p>
+
+    <div class="contact-box">
+      <h3>Des questions ?</h3>
+      <p>Pour toute question relative à vos données personnelles ou pour exercer vos droits :</p>
+      <p><a href="mailto:privacy@viboraapp.com">privacy@viboraapp.com</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/privacy">Confidentialité</a>
+      <a href="/terms">Conditions</a>
+      <a href="/support">Support</a>
+    </div>
+    <p>&copy; 2025 Vibora. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
